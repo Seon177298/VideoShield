@@ -29,9 +29,11 @@ def main(args):
         model_path = args.model_path
     else:
         if model_name == 'modelscope':
-            model_path = 'damo-vilab/text-to-video-ms-1.7b'
+            # model_path = 'damo-vilab/text-to-video-ms-1.7b'
+            model_path = '/home/hub/text-to-video-ms-1.7b'
         elif model_name == 'stable-video-diffusion':
-            model_path = 'stabilityai/stable-video-diffusion-img2vid-xt'
+            # model_path = 'stabilityai/stable-video-diffusion-img2vid-xt'
+            model_path = '/home/hub/stable-video-diffusion-img2vid-xt'
         else:
             raise ValueError
 
